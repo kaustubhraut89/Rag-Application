@@ -1,0 +1,7 @@
+#ignore enviroment variable
+.env
+
+__pycache__/
+
+venv/
+.env/.env
